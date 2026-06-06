@@ -114,7 +114,7 @@ export default function Contact() {
       </div>
 
       <div className="relative z-10 w-full max-w-[1440px] mx-auto px-6 py-12">
-        <div className="text-center mb-16">
+        <div className="text-center mb-16 animate-fade-in-up">
           <h1 className="text-5xl md:text-6xl font-bold mb-4">
             <span className="text-white">Let's</span>{" "}
             <span className="bg-gradient-to-r from-blue-400 via-purple-500 to-teal-400 bg-clip-text text-transparent">
@@ -127,7 +127,7 @@ export default function Contact() {
         </div>
 
         {/* Contact Information Section - Top Row */}
-        <div className="mb-12">
+        <div className="mb-12 animate-fade-in-up animation-delay-200">
           <div className="bg-white/10 backdrop-blur-md rounded-2xl p-8 border border-white/20 shadow-xl max-w-6xl mx-auto">
             <h2 className="text-2xl font-bold text-white mb-6 text-center">Contact Information</h2>
             <p className="text-white/70 mb-8 text-center max-w-2xl mx-auto">
@@ -135,7 +135,7 @@ export default function Contact() {
             </p>
 
             <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-              <div className="flex flex-col items-center text-center p-6 bg-white/5 rounded-xl border border-white/10 hover:border-white/20 transition-all duration-300 hover:scale-105">
+              <div className="flex flex-col items-center text-center p-6 bg-white/5 rounded-xl border border-white/10 hover:border-white/20 transition-all duration-300 hover:scale-105 animate-fade-in animation-delay-300">
                 <div className="w-16 h-16 rounded-xl bg-gradient-to-br from-blue-500 to-blue-600 flex items-center justify-center mb-4">
                   <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
@@ -145,7 +145,7 @@ export default function Contact() {
                 <a href="tel:+918187889752" className="text-blue-400 hover:text-blue-300 transition text-base">+91 8187889752</a>
               </div>
 
-              <div className="flex flex-col items-center text-center p-6 bg-white/5 rounded-xl border border-white/10 hover:border-white/20 transition-all duration-300 hover:scale-105">
+              <div className="flex flex-col items-center text-center p-6 bg-white/5 rounded-xl border border-white/10 hover:border-white/20 transition-all duration-300 hover:scale-105 animate-fade-in animation-delay-400">
                 <div className="w-16 h-16 rounded-xl bg-gradient-to-br from-purple-500 to-purple-600 flex items-center justify-center mb-4">
                   <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
@@ -155,7 +155,7 @@ export default function Contact() {
                 <a href="mailto:contact@sakethaiautomation.com" className="text-blue-400 hover:text-blue-300 transition text-sm break-all">contact@sakethaiautomation.com</a>
               </div>
 
-              <div className="flex flex-col items-center text-center p-6 bg-white/5 rounded-xl border border-white/10 hover:border-white/20 transition-all duration-300 hover:scale-105">
+              <div className="flex flex-col items-center text-center p-6 bg-white/5 rounded-xl border border-white/10 hover:border-white/20 transition-all duration-300 hover:scale-105 animate-fade-in animation-delay-500">
                 <div className="w-16 h-16 rounded-xl bg-gradient-to-br from-green-500 to-green-600 flex items-center justify-center mb-4">
                   <svg className="w-8 h-8 text-white" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
                     <path d="M20.52 3.48A11.92 11.92 0 0012 0a11.92 11.92 0 00-8.52 3.48A11.92 11.92 0 000 12c0 2.09.53 4.15 1.54 6L0 24l6-1.54A11.92 11.92 0 0012 24c3.21 0 6.22-1.25 8.52-3.48A11.92 11.92 0 0024 12 11.92 11.92 0 0020.52 3.48zM12 21.5a9.5 9.5 0 01-4.88-1.34L6 19l.95-1.1A9.5 9.5 0 0112 3.5c5.24 0 9.5 4.26 9.5 9.5S17.24 21.5 12 21.5z" />
@@ -184,7 +184,7 @@ export default function Contact() {
 
         {/* Form Section - Bottom */}
         <div className="grid lg:grid-cols-2 gap-8">
-          <div className="lg:order-2">
+          <div className="lg:order-2 animate-fade-in-up animation-delay-400">
             <div className="bg-white/10 backdrop-blur-md rounded-2xl p-8 border border-white/20 shadow-xl lg:sticky lg:top-24 max-w-full">
             <h2 className="text-2xl font-bold text-white mb-6">
               <span className="text-white">Let's get to know</span>{" "}
@@ -384,7 +384,7 @@ export default function Contact() {
           </div>
 
           {/* Additional Info Section - Left Side */}
-          <div className="lg:order-1 space-y-6">
+          <div className="lg:order-1 space-y-6 animate-fade-in-up animation-delay-300">
             <div className="bg-gradient-to-br from-blue-500/10 to-purple-500/10 backdrop-blur-md rounded-2xl p-8 border border-white/20 shadow-xl max-w-full">
               <h3 className="text-xl font-bold text-white mb-4">Why Reach Out?</h3>
               <ul className="space-y-3 text-white/80">

@@ -48,9 +48,9 @@ export default function Footer({ children }: { children: React.ReactNode }) {
           </nav>
 
           <div className="flex items-center gap-3">
-            <button className="px-4 py-2 rounded-lg bg-gradient-to-r from-blue-500 to-purple-600 font-medium hover:from-blue-600 hover:to-purple-700 transition shadow-lg hover:shadow-xl">
+            <Link to="/contact" className="px-4 py-2 rounded-lg bg-gradient-to-r from-blue-500 to-purple-600 font-medium hover:from-blue-600 hover:to-purple-700 transition-all duration-200 shadow-lg hover:shadow-xl active:scale-95 active:shadow-md">
               <span className="text-white">Get started</span>
-            </button>
+            </Link>
           </div>
         </header>
 
